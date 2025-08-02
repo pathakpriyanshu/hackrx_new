@@ -165,7 +165,7 @@ def compress_context(state:Any) -> str:
     # Split the context into overlapping chunks of ~500 tokens with 100 token overlap
     chunks = recursive_split(context, 2000, 200)
 
-    llm = ChatGroq(model=MODEL_NAME)
+    llm = ChatGroq(model=MODEL_NAME,api_key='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')
     compressed = ""
 
     # Prompt to guide the LLM on how to compress each chunk

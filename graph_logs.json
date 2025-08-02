@@ -1,54 +1,74 @@
 [
   {
-    "answer_query": "Yes, the policy covers maternity expenses, including pre-natal and post-natal hospitalization expenses per delivery, and necessary vaccination for the newborn baby, subject to the following conditions:\n\n1. The female insured person must have been continuously covered under the policy for at least 24 months before availing of this benefit.\n2. The coverage is limited to two deliveries or lawful medical terminations of pregnancy under the policy and its renewals.\n3. Coverage includes medical treatment expenses traceable to childbirth (including complicated deliveries and caesarean sections) incurred during hospitalization, as well as lawful medical termination of pregnancy during the policy period.\n4. Ectopic pregnancy is covered under \"In-patient treatment,\" provided it is established by medical reports.\n5.",
-    "timestamp": "2025-08-02T13:56:59.816308+05:30"
-  },
-  {
-    "expand_query": "<Optimised Query: \"criteria and definition of 'Hospital' in insurance policies OR how 'Hospital' is classified and described in health insurance documents OR insurance policy explanation of 'Hospital' qualifications and standards\">",
-    "timestamp": "2025-08-02T13:56:59.971440+05:30"
-  },
-  {
-    "expand_query": "<Optimised Query: grace period and premium payment terms for National Parivar Mediclaim Plus Policy by National Insurance Co. Ltd., including renewal, break in policy, and cancellation conditions>",
-    "timestamp": "2025-08-02T13:57:00.075344+05:30"
-  },
-  {
-    "answer_query": "The waiting period for cataract surgery under health insurance policy terms is not explicitly mentioned in the retrieved context. Typically, waiting periods for specific treatments, including cataract surgery, may vary depending on the insurance provider and the policy terms. For detailed information, you would need to review the specific policy document or consult directly with the insurance provider.",
-    "timestamp": "2025-08-02T13:57:00.382413+05:30"
-  },
-  {
-    "check_content": "expand_query",
-    "timestamp": "2025-08-02T13:57:00.407368+05:30"
-  },
-  {
-    "answer_query": "Insurance coverage for AYUSH treatments includes:\n\n1. **Coverage Scope**:\n   AYUSH treatments refer to medical and/or hospitalization interventions under Ayurveda, Yoga and Naturopathy, Unani, Siddha, and Homeopathy systems.\n\n2. **Eligibility Criteria**:\n   - Treatment must be provided in an AYUSH Hospital or Day Care Centre.\n   - AYUSH Hospitals can be Central/State Government facilities, teaching hospitals attached to AYUSH colleges recognized by relevant councils, or standalone/co-located hospitals registered with local authorities.\n\n3. **Hospitalization Requirements**:\n   The AYUSH Hospital must:\n   - Have at least 5 inpatient beds.\n   - Be supervised round the clock by a qualified AYUSH Medical Practitioner.\n   - Maintain dedicated",
-    "timestamp": "2025-08-02T13:57:01.510034+05:30"
+    "check_content": "answer_query",
+    "timestamp": "2025-08-02T16:49:46.601821+05:30"
   },
   {
     "check_content": "answer_query",
-    "timestamp": "2025-08-02T13:57:06.936830+05:30"
-  },
-  {
-    "expand_query": "<Optimised Query: benefits, eligibility requirements, coverage details, exclusions, and tax advantages for preventive health check-ups under various health insurance policies>",
-    "timestamp": "2025-08-02T13:57:08.279663+05:30"
-  },
-  {
-    "answer_query": "The grace period for premium payment under the National Parivar Mediclaim Plus Policy by National Insurance Co. Ltd. is the duration allowed after the premium renewal date during which the premium can still be paid without a break in policy. If the premium is not paid within this grace period, a break in policy occurs, leading to a lapse in coverage. Specific details about the exact duration of the grace period are not provided in the retrieved context.",
-    "timestamp": "2025-08-02T13:57:08.417514+05:30"
+    "timestamp": "2025-08-02T16:49:46.873815+05:30"
   },
   {
     "check_content": "answer_query",
-    "timestamp": "2025-08-02T13:57:08.765239+05:30"
+    "timestamp": "2025-08-02T16:49:46.885595+05:30"
   },
   {
     "check_content": "answer_query",
-    "timestamp": "2025-08-02T13:57:08.791045+05:30"
+    "timestamp": "2025-08-02T16:49:46.905515+05:30"
   },
   {
-    "answer_query": "The retrieved context does not contain a specific definition or detailed criteria for 'Hospital' within the insurance policy. If you need further information, you may need to consult the policy documents directly or provide more specific details for clarification.",
-    "timestamp": "2025-08-02T13:57:09.523857+05:30"
+    "check_content": "answer_query",
+    "timestamp": "2025-08-02T16:49:46.950791+05:30"
   },
   {
-    "answer_query": "The retrieved context does not provide specific details regarding the benefits, eligibility requirements, coverage details, exclusions, or tax advantages for preventive health check-ups under health insurance policies. If you need information on this specific topic, please provide additional input or clarify the query further.",
-    "timestamp": "2025-08-02T13:57:09.893080+05:30"
+    "check_content": "**answer_query**",
+    "timestamp": "2025-08-02T16:49:46.970478+05:30"
+  },
+  {
+    "check_content": "answer_query",
+    "timestamp": "2025-08-02T16:49:46.992763+05:30"
+  },
+  {
+    "expand_query": "<Optimised Query: cataract surgery waiting period policy coverage limits exclusions portability>",
+    "timestamp": "2025-08-02T16:49:47.077576+05:30"
+  },
+  {
+    "answer_query": "The policy reimburses expenses for health check-ups at the end of every block of two continuous policy years, provided the policy has been renewed without a break. The reimbursement is subject to the limits specified in the Table of Benefits.",
+    "timestamp": "2025-08-02T16:49:47.271763+05:30"
+  },
+  {
+    "answer_query": "The waiting period for pre-existing diseases and their direct complications is thirty-six (36) months of continuous coverage from the inception of the first policy. This coverage is subject to the pre-existing disease being declared at the time of application and accepted by the insurer.",
+    "timestamp": "2025-08-02T16:49:47.501071+05:30"
+  },
+  {
+    "answer_query": "A grace period is provided for premium payment after the due date, allowing the policyholder to renew or continue the policy without losing continuity benefits. If the premium is paid within the grace period, coverage remains available. However, if the premium is not paid within this period, the policy will be canceled, and no refund will be allowed.",
+    "timestamp": "2025-08-02T16:49:47.554657+05:30"
+  },
+  {
+    "answer_query": "A No Claim Discount (NCD) of 5% on the base premium is offered on renewal for a one-year policy term if no claims were made in the preceding year. For policies exceeding one year, the NCD for each claim-free year is aggregated, but the maximum aggregate NCD is capped at 5% of the total base premium for the policy term.",
+    "timestamp": "2025-08-02T16:49:47.893588+05:30"
+  },
+  {
+    "answer_query": "For Plan A, the daily room rent is capped at 1% of the Sum Insured, and ICU charges are capped at 2% of the Sum Insured. However, these limits do not apply if the treatment is for a listed procedure in a Preferred Provider Network (PPN). The listed procedures and PPN details are updated on the company's website periodically.",
+    "timestamp": "2025-08-02T16:49:47.980211+05:30"
+  },
+  {
+    "answer_query": "A hospital is defined as an institution that:\n\n1. Has at least 10 inpatient beds in towns with a population below 10 lakhs, or 15 beds in all other places.\n2. Employs qualified nursing staff available round the clock.\n3. Has qualified medical practitioners in charge 24/7.\n4. Possesses a fully equipped operation theatre where surgical procedures are performed.\n5. Maintains daily records of patients and makes them accessible to authorized personnel.",
+    "timestamp": "2025-08-02T16:49:48.040199+05:30"
+  },
+  {
+    "answer_query": "The policy covers medical expenses for inpatient treatment under Ayurveda, Yoga, Naturopathy, Unani, Siddha, and Homeopathy systems up to the Sum Insured limit, provided the treatment is taken in an AYUSH Hospital. The AYUSH Hospital must meet specific criteria, such as having at least 5 inpatient beds, qualified AYUSH medical practitioners available round the clock, dedicated AYUSH therapy sections, and maintaining daily patient records accessible to the insurance company.",
+    "timestamp": "2025-08-02T16:49:48.131792+05:30"
+  },
+  {
+    "answer_query": "The policy covers maternity expenses, including childbirth and lawful medical termination of pregnancy, provided the female insured person has been continuously covered for at least 24 months. The benefit is limited to two deliveries or terminations during the policy period. However, it excludes coverage for insured persons below 18 years or above 45 years, ectopic pregnancies (unless covered under in-patient treatment), and maternity expenses for surrogate mothers unless specified under infertility coverage.",
+    "timestamp": "2025-08-02T16:49:48.151215+05:30"
+  },
+  {
+    "answer_query": "The policy specifies a waiting period of two (2) years for cataract surgery. Additionally, the coverage for cataract treatment is subject to a limit of 25% of the sum insured or INR 40,000 per eye, whichever is lower, per policy period. If the insured person has continuous coverage without any break (as per IRDAI portability norms), the waiting period may be reduced based on prior coverage.",
+    "timestamp": "2025-08-02T16:49:48.731351+05:30"
+  },
+  {
+    "answer_query": "Yes, the policy indemnifies the medical expenses for the organ donor's hospitalization for harvesting the organ, provided the following conditions are met:\n\n1. The organ donation complies with the Transplantation of Human Organs Act, 1994 (and its amendments).\n2. The organ is donated to an insured person who has been medically advised to undergo an organ transplant.\n3. The medical expenses are incurred for the organ donor as an in-patient in a hospital.\n4. A claim has been admitted under the In-patient Treatment Section for the insured person undergoing the organ transplant.\n\nHowever, the policy excludes:\n- Pre-hospitalization or post-hospitalization medical expenses of the organ donor.\n- Costs associated with acquiring the donor's organ.\n- Medical expenses for experimental or investigational organ transplants.\n- Any medical treatment or complications for the donor resulting from harvesting.\n- Expenses related to organ transportation or preservation.",
+    "timestamp": "2025-08-02T16:49:48.939550+05:30"
   }
 ]

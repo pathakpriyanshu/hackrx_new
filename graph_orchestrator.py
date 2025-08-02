@@ -30,18 +30,18 @@ load_dotenv()
 
 # Initialize LLM model
 # Azure OpenAI configuration
-AZURE_ENDPOINT        = "https://rishu-mdodjz43-eastus2.cognitiveservices.azure.com/"
+AZURE_ENDPOINT        = "https://priya-mdt42q2r-eastus2.cognitiveservices.azure.com/"
 AZURE_DEPLOYMENT_NAME = "gpt-4o"
-AZURE_API_VERSION     = "2024-05-01-preview"
+AZURE_API_VERSION     = "2024-12-01-preview"
 AZURE_API_KEY         = os.getenv("AZURE_OPENAI_GPT_API")
 
 llm = AzureChatOpenAI(
     deployment_name=AZURE_DEPLOYMENT_NAME,
     azure_endpoint=AZURE_ENDPOINT,
     api_version=AZURE_API_VERSION,
-    api_key=AZURE_API_KEY,
-    temperature=0.8,
-    max_tokens=150,
+    api_key='E2IO5AG0aUEjbypLUDAud4ewMQCKyFQQ8hhZDWZlP0hBqHNSSQ8tJQQJ99BHACHYHv6XJ3w3AAAAACOGu1pH',
+    temperature=0.0,
+    max_tokens=1000,
 )
 
 # Initialize embedding model
